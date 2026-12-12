@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/0001-two-sum) |
 | [0042-trapping-rain-water](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/0053-maximum-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/0121-best-time-to-buy-and-sell-stock) |
 ## Hash Table
 |  |
 | ------- |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/0053-maximum-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/0121-best-time-to-buy-and-sell-stock) |
 ## Two Pointers
 |  |
 | ------- |

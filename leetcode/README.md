@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/0121-best-time-to-buy-and-sell-stock) |
+| [0283-move-zeroes](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/0042-trapping-rain-water) |
+| [0283-move-zeroes](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0283-move-zeroes) |
 ## Stack
 |  |
 | ------- |

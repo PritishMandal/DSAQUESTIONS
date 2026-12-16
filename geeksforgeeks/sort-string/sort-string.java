@@ -3,7 +3,7 @@ class Solution {
 
         char arr[] = s.toCharArray();
 
-        Arrays.sort(arr);//
+        Arrays.sort(arr);// inbuild method
 
         return new String(arr);
     }

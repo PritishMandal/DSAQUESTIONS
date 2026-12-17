@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0268-missing-number) |
+| [1421-find-numbers-with-even-number-of-digits](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1421-find-numbers-with-even-number-of-digits) |
 | [2752-sum-multiples](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/2752-sum-multiples) |
 ## Array
 |  |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0283-move-zeroes) |
+| [1421-find-numbers-with-even-number-of-digits](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1421-find-numbers-with-even-number-of-digits) |
 | [1603-running-sum-of-1d-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1603-running-sum-of-1d-array) |
 | [2058-concatenation-of-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/2058-concatenation-of-array) |
 ## Hash Table

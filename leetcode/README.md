@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/0121-best-time-to-buy-and-sell-stock) |
+| [0169-majority-element](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0283-move-zeroes) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/0001-two-sum) |
+| [0169-majority-element](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0268-missing-number) |
 | [1635-number-of-good-pairs](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1635-number-of-good-pairs) |
@@ -34,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -56,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0268-missing-number) |
 ## Binary Search
@@ -77,5 +81,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0169-majority-element) |
 | [1635-number-of-good-pairs](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1635-number-of-good-pairs) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0169-majority-element) |
 <!---LeetCode Topics End-->

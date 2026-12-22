@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0283-move-zeroes) |
 | [0941-sort-array-by-parity](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0941-sort-array-by-parity) |
+| [1217-relative-sort-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1217-relative-sort-array) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1421-find-numbers-with-even-number-of-digits) |
 | [1580-shuffle-the-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1580-shuffle-the-array) |
 | [1603-running-sum-of-1d-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1603-running-sum-of-1d-array) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0268-missing-number) |
+| [1217-relative-sort-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1217-relative-sort-array) |
 | [1635-number-of-good-pairs](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1635-number-of-good-pairs) |
 ## Divide and Conquer
 |  |
@@ -65,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0268-missing-number) |
 | [0941-sort-array-by-parity](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0941-sort-array-by-parity) |
+| [1217-relative-sort-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1217-relative-sort-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -90,4 +93,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0169-majority-element) |
+## Counting Sort
+|  |
+| ------- |
+| [1217-relative-sort-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1217-relative-sort-array) |
+## Quicksort
+|  |
+| ------- |
+| [1217-relative-sort-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1217-relative-sort-array) |
+## Bubble Sort
+|  |
+| ------- |
+| [1217-relative-sort-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1217-relative-sort-array) |
 <!---LeetCode Topics End-->

@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0672-bulb-switcher-ii) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1421-find-numbers-with-even-number-of-digits) |
 | [1635-number-of-good-pairs](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1635-number-of-good-pairs) |
 | [2752-sum-multiples](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/2752-sum-multiples) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0672-bulb-switcher-ii) |
 ## Simulation
 |  |
 | ------- |
@@ -127,4 +129,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0319-bulb-switcher) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->

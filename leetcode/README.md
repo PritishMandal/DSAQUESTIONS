@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1421-find-numbers-with-even-number-of-digits) |
 | [1635-number-of-good-pairs](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1635-number-of-good-pairs) |
 | [2752-sum-multiples](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/2752-sum-multiples) |
+| [4275-traffic-signal-color](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/4275-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2058-concatenation-of-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/2058-concatenation-of-array) |
+| [4275-traffic-signal-color](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/4275-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -142,4 +144,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0672-bulb-switcher-ii) |
+## String
+|  |
+| ------- |
+| [4275-traffic-signal-color](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/4275-traffic-signal-color) |
 <!---LeetCode Topics End-->

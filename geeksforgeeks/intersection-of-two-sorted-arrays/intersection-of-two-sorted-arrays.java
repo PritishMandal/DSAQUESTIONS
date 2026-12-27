@@ -15,7 +15,7 @@ class Solution {
                  list.add(arr1[i]);
                 i++;
                 j++;
-            }
+             }
             else if (arr1[i] < arr2[j]) {
                 i++;
             }
@@ -26,4 +26,4 @@ class Solution {
          return list;
         
     }
-}
+} 

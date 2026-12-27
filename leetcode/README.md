@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0448-find-all-numbers-disappeared-in-an-array) |
 | [0941-sort-array-by-parity](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0941-sort-array-by-parity) |
 | [1217-relative-sort-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1217-relative-sort-array) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0448-find-all-numbers-disappeared-in-an-array) |
 | [1217-relative-sort-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1217-relative-sort-array) |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1482-how-many-numbers-are-smaller-than-the-current-number) |
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/0042-trapping-rain-water) |
 | [0283-move-zeroes](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0941-sort-array-by-parity](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0941-sort-array-by-parity) |
 ## Stack
 |  |
@@ -75,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0941-sort-array-by-parity](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0941-sort-array-by-parity) |
 | [1217-relative-sort-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1217-relative-sort-array) |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1482-how-many-numbers-are-smaller-than-the-current-number) |
@@ -82,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 ## Bit Manipulation
 |  |
 | ------- |

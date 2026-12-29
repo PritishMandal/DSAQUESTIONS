@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0069-sqrtx) |
+| [0189-rotate-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0231-power-of-two) |
 | [0268-missing-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0319-bulb-switcher) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0169-majority-element) |
+| [0189-rotate-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0268-missing-number) |
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/0042-trapping-rain-water) |
+| [0189-rotate-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0941-sort-array-by-parity](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0941-sort-array-by-parity) |

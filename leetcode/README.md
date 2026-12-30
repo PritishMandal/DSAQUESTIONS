@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0448-find-all-numbers-disappeared-in-an-array) |
 | [0941-sort-array-by-parity](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0941-sort-array-by-parity) |
+| [1168-duplicate-zeros](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1168-duplicate-zeros) |
 | [1217-relative-sort-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1217-relative-sort-array) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1421-find-numbers-with-even-number-of-digits) |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1482-how-many-numbers-are-smaller-than-the-current-number) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0941-sort-array-by-parity](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0941-sort-array-by-parity) |
+| [1168-duplicate-zeros](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1168-duplicate-zeros) |
 ## Stack
 |  |
 | ------- |

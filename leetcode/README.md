@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1603-running-sum-of-1d-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1603-running-sum-of-1d-array) |
 | [1635-number-of-good-pairs](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1635-number-of-good-pairs) |
 | [2058-concatenation-of-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/2058-concatenation-of-array) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/2163-kth-distinct-string-in-an-array) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/2210-find-target-indices-after-sorting-array) |
 ## Hash Table
 |  |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1217-relative-sort-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1217-relative-sort-array) |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1482-how-many-numbers-are-smaller-than-the-current-number) |
 | [1635-number-of-good-pairs](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1635-number-of-good-pairs) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/2163-kth-distinct-string-in-an-array) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0169-majority-element) |
 | [1635-number-of-good-pairs](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1635-number-of-good-pairs) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/2163-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -159,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [2163-kth-distinct-string-in-an-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/2163-kth-distinct-string-in-an-array) |
 | [4275-traffic-signal-color](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/4275-traffic-signal-color) |
 ## Newton's Method
 |  |

@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1603-running-sum-of-1d-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1603-running-sum-of-1d-array) |
 | [1635-number-of-good-pairs](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1635-number-of-good-pairs) |
 | [2058-concatenation-of-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/2058-concatenation-of-array) |
+| [2210-find-target-indices-after-sorting-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/2210-find-target-indices-after-sorting-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -89,12 +90,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0941-sort-array-by-parity](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0941-sort-array-by-parity) |
 | [1217-relative-sort-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1217-relative-sort-array) |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1482-how-many-numbers-are-smaller-than-the-current-number) |
+| [2210-find-target-indices-after-sorting-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/2210-find-target-indices-after-sorting-array) |
 ## Binary Search
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0069-sqrtx) |
 | [0268-missing-number](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0349-intersection-of-two-arrays) |
+| [2210-find-target-indices-after-sorting-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/2210-find-target-indices-after-sorting-array) |
 ## Bit Manipulation
 |  |
 | ------- |

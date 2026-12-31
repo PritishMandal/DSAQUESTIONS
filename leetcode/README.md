@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/0672-bulb-switcher-ii) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1421-find-numbers-with-even-number-of-digits) |
 | [1635-number-of-good-pairs](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1635-number-of-good-pairs) |
+| [1693-sum-of-all-odd-length-subarrays](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1693-sum-of-all-odd-length-subarrays) |
 | [2752-sum-multiples](https://github.com/PritishMandal/GeeksforGeeks/tree/master/LeetCode/2752-sum-multiples) |
 | [4275-traffic-signal-color](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/4275-traffic-signal-color) |
 ## Array
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1580-shuffle-the-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1580-shuffle-the-array) |
 | [1603-running-sum-of-1d-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1603-running-sum-of-1d-array) |
 | [1635-number-of-good-pairs](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1635-number-of-good-pairs) |
+| [1693-sum-of-all-odd-length-subarrays](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1693-sum-of-all-odd-length-subarrays) |
 | [2058-concatenation-of-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/2058-concatenation-of-array) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/2163-kth-distinct-string-in-an-array) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/2210-find-target-indices-after-sorting-array) |
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1603-running-sum-of-1d-array](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1603-running-sum-of-1d-array) |
+| [1693-sum-of-all-odd-length-subarrays](https://github.com/PritishMandal/DSAQUESTIONS/tree/master/LeetCode/1693-sum-of-all-odd-length-subarrays) |
 ## Counting
 |  |
 | ------- |

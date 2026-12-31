@@ -1,0 +1,5 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/absolute-value/1?source=explore">Absolute Value</a></h2><h3>Difficulty: Basic</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 18px;">Given an integer <strong>n</strong>, find the absolute value of the integer n.</span></p><p><span style="font-size: 18px;"><strong>Examples:</strong></span></p><pre><span style="font-size: 18px;"><strong>Input:</strong> n = -32
+<strong>Output: </strong>32
+<strong>Explanation: </strong>The absolute value of -32 is 32.<br></span></pre><pre><span style="font-size: 18px;"><strong>Input:</strong> n = 45
+<strong>Output: </strong>45
+<strong>Explanation: </strong>The absolute value of 45 is 45 itself.</span></pre></div><br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Mathematics</code>&nbsp;
